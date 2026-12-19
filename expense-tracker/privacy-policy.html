@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Privacy Policy — Axio Money</title>
-  <meta name="description" content="Privacy Policy for Axio Money: Expense Tracker by Sajid Khokhar.">
+  <meta name="description" content="Privacy Policy for Axio Money: Expense Tracker on iOS and Android, by Sajid Khokhar.">
   <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -12,46 +12,59 @@
     <header>
       <p class="app">Axio Money: Expense Tracker</p>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated December 10, 2026</p>
+      <p class="updated">Last updated December 19, 2026</p>
     </header>
 
     <section id="intro">
       <h2>Introduction</h2>
-      <p>Axio Money does not collect, transmit, or store your personal financial data on any server. There is no account to create and no cloud sync: everything you enter or scan stays on your device. This policy explains the limited technical data we do collect, the permissions the app asks for, and why.</p>
+      <p>This policy covers Axio Money on both iPhone/iPad (iOS) and Android. Where the two differ, it says so.</p>
+      <p>Axio Money does not collect, transmit, or store your personal financial data on our servers. There is no account to create and the app has no cloud sync of its own: what you enter stays on your device. This policy explains the limited technical data we do collect, the permissions the app asks for, and why.</p>
     </section>
 
     <section id="collect">
       <h2>1. Information We Collect</h2>
-      <p><strong>Usage analytics.</strong> We collect anonymized data about how the app is used &mdash; such as app opens, screens and features used, device type, OS version, and locale &mdash; via Firebase Analytics. Event details never include your transactions, amounts, titles, notes, or scanned content. Firebase assigns an app-instance identifier; the advertising identifier is only used if you allow tracking when asked.</p>
-      <p><strong>Crash reports.</strong> If the app crashes, an anonymized report is sent via Firebase Crashlytics to help us diagnose and fix issues. Crash reports do not contain your financial data.</p>
-      <p><strong>Push notification token.</strong> If you allow notifications, Apple and Firebase Cloud Messaging provide a device token so notifications can be delivered. It is not linked to your financial data.</p>
-      <p><strong>Anonymous authentication &amp; remote configuration.</strong> The app signs in to Firebase anonymously (no name, email, or password) and reads app settings, such as the free usage limit and update notices, from Firebase. This sends none of your financial data.</p>
-      <p><strong>Subscription status.</strong> Purchase receipts are validated with Apple via StoreKit to manage your premium access. We do not store payment information.</p>
-      <p><strong>Support email.</strong> If you contact us for support, we receive your email address solely to respond to your inquiry.</p>
-      <p class="note">We do not collect names, financial data, location, contacts, photos, or any personally identifiable information during normal app use.</p>
+      <p><strong>Usage analytics.</strong> We collect data about how the app is used &mdash; such as app opens, screens and features used, device type, OS version, language and region &mdash; via Firebase Analytics. Event details never include your transactions, amounts, titles, notes, messages or scanned content. Firebase assigns an app-instance identifier and estimates an approximate location (such as country or city) from your IP address.</p>
+      <p><strong>Advertising identifier.</strong> On iOS it is used only if you allow tracking when asked. On Android, Firebase Analytics may collect the Android advertising ID; you can delete or reset it in your phone's Google settings, under Ads.</p>
+      <p><strong>Crash reports.</strong> If the app crashes, a report with device and app details is sent via Firebase Crashlytics so we can fix the problem. Crash reports do not contain your financial data.</p>
+      <p><strong>Remote configuration.</strong> The app reads settings, such as the free usage limit and update notices, from Firebase. On iOS it first signs in to Firebase anonymously (no name, email, or password). This sends none of your financial data.</p>
+      <p><strong>Push notification token (iOS only).</strong> If you allow notifications, Apple and Firebase Cloud Messaging provide a device token so notifications can be delivered. The Android app does not use push notifications.</p>
+      <p><strong>Purchases.</strong> Subscriptions are handled by Apple on iOS and by Google Play on Android. The app checks with them whether Premium is active. We never receive your card or payment details.</p>
+      <p><strong>Support email.</strong> If you contact us for support, we receive your email address and what you write, solely to respond to you.</p>
+      <p class="note">We do not collect your name, financial data, contacts, photos, messages, or precise (GPS) location.</p>
     </section>
 
     <section id="device">
-      <h2>2. Data Stored on Your Device Only</h2>
-      <p>The following data is entered by you and stored locally on your device only. We have no access to it.</p>
+      <h2>2. Data Stored on Your Device</h2>
+      <p>The following is stored on your device. We have no access to it.</p>
       <p>Expenses, income, categories, and notes.</p>
       <p>Accounts and wallets, budgets, tags, financial goals and savings objectives.</p>
-      <p>Results of Scan entries. Photos you scan are processed on the spot and are not saved or uploaded by the app.</p>
-      <p>AI chat history and generated insights.</p>
-      <p>Profile preferences including currency, theme, avatar, and notification settings.</p>
-      <p class="note">None of this data leaves your device unless you explicitly export it yourself using the in-app export feature.</p>
+      <p>Profile preferences including name, currency, theme, avatar, language and reminder settings.</p>
+      <p>On iOS: results of Scan entries, AI chat history and generated insights. Photos you scan are processed on the spot and are not saved or uploaded by the app.</p>
+      <p>On Android, if you turn on SMS auto-add: the amount, payee and date of payments found in your messages.</p>
+      <p class="note">We never receive this data. It leaves your device only if you export or share it, or through your device's own backup (for example iCloud Backup or Google backup), which is controlled by you in your device settings. Payments found in messages and still waiting in the SMS list are excluded from Android backup.</p>
+    </section>
+
+    <section id="sms">
+      <h2>3. SMS Messages (Android only)</h2>
+      <p>SMS auto-add is an optional feature that adds expenses and income from bank and payment messages. It is off until you turn it on, and the app explains it and asks you to agree before Android asks for permission.</p>
+      <p><strong>What is read.</strong> With your permission (<em>Receive SMS</em> and <em>Read SMS</em>), the app reads new incoming messages and looks through your inbox for the last 30 days to find payments.</p>
+      <p><strong>What is kept.</strong> Only the amount, whether it is money in or out, the payee, the date, whether a card was used, and an identifier that stops the same payment being added twice. The text of the message is not stored.</p>
+      <p><strong>What is shared.</strong> Nothing. Messages are processed entirely on your phone. Their content is never sent to us, to Firebase, or to anyone else, and is never used for advertising, credit scoring or lending. Analytics only records that the feature found or added a payment, with no details from the message.</p>
+      <p><strong>Turning it off.</strong> Switch the feature off in the app, or remove the SMS permission in Android Settings, at any time. The rest of the app keeps working.</p>
     </section>
 
     <section id="ai">
-      <h2>3. AI &amp; Scan</h2>
+      <h2>4. AI &amp; Scan (iOS only)</h2>
       <p><strong>On-device only.</strong> All AI features &mdash; including Axie AI, spending insights, savings tips, and understanding Scan entries &mdash; use Apple Foundation Models and run entirely on your device. Receipt and screenshot text is read on your device with Apple's Vision framework. Your financial data is never sent to external AI servers or third parties.</p>
-      <p><strong>Device requirement.</strong> AI features require a compatible Apple device that supports Apple Foundation Models. On unsupported devices, these features are simply unavailable and no data is collected.</p>
-      <p><strong>Chat history.</strong> AI conversation history is stored locally on your device and is permanently deleted when you use Delete Account in Settings.</p>
+      <p><strong>Device requirement.</strong> AI features require a compatible Apple device that supports Apple Foundation Models. On unsupported devices, these features are unavailable.</p>
+      <p><strong>Chat history.</strong> AI conversation history is stored on your device and is deleted when you use Delete Account in Settings.</p>
     </section>
 
     <section id="permissions">
-      <h2>4. Permissions We Request</h2>
-      <p>Axio Money asks for a permission only when you use the feature that needs it. Every permission is optional and can be changed in iOS Settings &rarr; Axio Money. Declining affects only the related feature.</p>
+      <h2>5. Permissions We Request</h2>
+      <p>Axio Money asks for a permission only when you use the feature that needs it. Every permission is optional, and declining affects only the related feature.</p>
+      <h3>iPhone and iPad</h3>
+      <p>Change any of these in iOS Settings &rarr; Axio Money.</p>
       <p><strong>Notifications.</strong> Budget alerts when you approach or exceed a budget, and an optional daily reminder to log your expenses. These are scheduled on your device. The app also registers for Apple Push Notification service (delivered through Firebase Cloud Messaging) so we can send occasional announcements. Optional: change anytime in iOS Settings &rarr; Notifications.</p>
       <p><strong>App Tracking Transparency.</strong> Asks whether Axio Money may use your device's advertising identifier for app-performance measurement through Firebase Analytics. Optional: if you decline, every feature works exactly the same. Axio Money shows no ads and does not sell or share your data for advertising.</p>
       <p><strong>Camera.</strong> Used by Scan to read receipts, bills, salary slips and barcodes so the app can fill in an expense or income for you. Text is recognized on your device using Apple's Vision framework. Photos are not uploaded and are not saved by the app; only the transaction you keep is stored.</p>
@@ -60,42 +73,48 @@
       <p><strong>Siri, Shortcuts &amp; Back Tap.</strong> App Intents let you add an expense or income from Shortcuts, Siri, the Action Button or Back Tap without opening the app. They run on your device and use no extra permission prompt.</p>
       <p><strong>Widgets.</strong> Home Screen and Lock Screen widgets read a summary of your data from storage shared with the app on your device. No permission prompt and nothing is sent anywhere.</p>
       <p><strong>Apple Intelligence (optional).</strong> Axie AI, spending insights and Scan understanding use Apple Foundation Models, an optional iOS feature on supported devices. It is not a permission; it runs on your device.</p>
-      <p class="note">Axio Money does not request access to your location, contacts, calendars, health data, Bluetooth, or local network.</p>
+      <p class="note">The iOS app does not request access to your location, contacts, calendars, health data, Bluetooth, or local network.</p>
+      <h3>Android</h3>
+      <p>Change any of these in Android Settings &rarr; Apps &rarr; Axio Money.</p>
+      <p><strong>Notifications.</strong> Budget alerts, an optional daily reminder, and a notice when a payment is found in a message. These are created on your phone.</p>
+      <p><strong>SMS (Receive and Read).</strong> Used only for SMS auto-add, as described above.</p>
+      <p><strong>Other.</strong> Internet access, vibration, Google Play billing and the advertising ID permission are granted automatically by Android and show no prompt.</p>
+      <p class="note">The Android app does not request access to your location, contacts, camera, microphone, photos or files.</p>
     </section>
 
     <section id="third-party">
-      <h2>5. Third-Party Services</h2>
+      <h2>6. Third-Party Services</h2>
       <dl>
-        <div><dt>Firebase — Google LLC</dt><dd><a href="https://firebase.google.com/support/privacy">Privacy Policy</a></dd></div>
+        <div><dt>Firebase &mdash; Google LLC</dt><dd><a href="https://firebase.google.com/support/privacy">Privacy Policy</a></dd></div>
+        <div><dt>Apple &mdash; App Store, StoreKit (iOS)</dt><dd><a href="https://www.apple.com/legal/privacy/">Privacy Policy</a></dd></div>
+        <div><dt>Google Play &mdash; billing, reviews (Android)</dt><dd><a href="https://policies.google.com/privacy">Privacy Policy</a></dd></div>
       </dl>
-      <p>Firebase Analytics, Crashlytics, Authentication (anonymous), Firestore (read-only remote configuration), and Cloud Messaging are used for anonymized analytics, crash reporting, anonymous sign-in, app settings, and notifications.</p>
-      <dl>
-        <div><dt>Apple &mdash; StoreKit</dt><dd><a href="https://www.apple.com/legal/privacy/">Privacy Policy</a></dd></div>
-      </dl>
-      <p>Subscriptions are processed by Apple via StoreKit. Axio Money does not use iCloud or any other cloud sync for your data.</p>
-      <p class="note">Axio Money is ad-free. We do not sell, share, or rent your personal information to advertisers or any third party. If you decline the tracking prompt, nothing about the app changes.</p>
+      <p>Firebase Analytics, Crashlytics and Firestore (read-only app settings) are used on both platforms. The iOS app also uses Firebase Authentication (anonymous) and Cloud Messaging.</p>
+      <p class="note">Axio Money shows no ads. We do not sell or rent your personal information, or share it with advertisers.</p>
     </section>
 
     <section id="controls">
-      <h2>6. Your Controls</h2>
+      <h2>7. Your Controls</h2>
       <dl>
         <div><dt>Access &amp; Edit</dt><dd>Available in app</dd></div>
         <div><dt>Export Data</dt><dd>CSV, JSON, PDF, Text, or Markdown</dd></div>
-        <div><dt>Delete Account</dt><dd>Settings &rarr; Delete Account</dd></div>
-        <div><dt>Push Notifications</dt><dd>iOS Settings &rarr; Notifications</dd></div>
-        <div><dt>Camera, Face ID</dt><dd>iOS Settings &rarr; Axio Money</dd></div>
-        <div><dt>Analytics Opt-Out</dt><dd>iOS Settings &rarr; Privacy &rarr; Tracking</dd></div>
+        <div><dt>Delete Account (erase all data)</dt><dd>Settings &rarr; Delete Account</dd></div>
+        <div><dt>Notifications</dt><dd>Device Settings &rarr; Axio Money</dd></div>
+        <div><dt>Camera, Face ID (iOS)</dt><dd>iOS Settings &rarr; Axio Money</dd></div>
+        <div><dt>SMS auto-add (Android)</dt><dd>In app, or Android Settings &rarr; Permissions</dd></div>
+        <div><dt>Tracking (iOS)</dt><dd>iOS Settings &rarr; Privacy &rarr; Tracking</dd></div>
+        <div><dt>Advertising ID (Android)</dt><dd>Android Settings &rarr; Google &rarr; Ads</dd></div>
       </dl>
-      <p class="note">Deleting your account permanently erases all locally stored data including AI chat history. This action cannot be undone.</p>
+      <p class="note">Delete Account erases the data the app stores on your device. This cannot be undone. Uninstalling the app also removes it. To ask us to delete analytics or support data connected to you, email us.</p>
     </section>
 
     <section id="children">
-      <h2>7. Children's Privacy</h2>
-      <p>Axio Money is rated 4+ on the App Store and its content is suitable for all ages. It is a general money tracking app and is not designed specifically for children. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us at <a href="mailto:support.sajidapps@gmail.com">support.sajidapps@gmail.com</a> and we will promptly delete it.</p>
+      <h2>8. Children's Privacy</h2>
+      <p>Axio Money is a general money tracking app and is not designed for children. It is rated 4+ on the App Store; on Google Play it is intended for users aged 18 and over. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us at <a href="mailto:support.sajidapps@gmail.com">support.sajidapps@gmail.com</a> and we will delete it.</p>
     </section>
 
     <section id="retention">
-      <h2>8. Data Retention</h2>
+      <h2>9. Data Retention</h2>
       <dl>
         <div><dt>Your local data</dt><dd>Until deleted or app uninstalled</dd></div>
         <div><dt>Firebase Analytics</dt><dd>Up to 2 months</dd></div>
@@ -104,12 +123,12 @@
     </section>
 
     <section id="changes">
-      <h2>9. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. For significant changes, we will notify you via in-app notices or App Store update notes. Continued use of the app after changes constitutes your acceptance of the updated policy.</p>
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. For significant changes, we will notify you via in-app notices or app store update notes. Continued use of the app after changes constitutes your acceptance of the updated policy.</p>
     </section>
 
     <section id="contact">
-      <h2>10. Contact</h2>
+      <h2>11. Contact</h2>
       <dl>
         <div><dt>Developer</dt><dd>Sajid Khokhar</dd></div>
         <div><dt>Email</dt><dd><a href="mailto:support.sajidapps@gmail.com">support.sajidapps@gmail.com</a></dd></div>
@@ -118,7 +137,7 @@
     </section>
 
     <section id="international-privacy">
-      <h2>11. GDPR &amp; CCPA Compliance</h2>
+      <h2>12. GDPR &amp; CCPA Compliance</h2>
       <p>Axio Money is designed to comply with global privacy standards, including the General Data Protection Regulation (GDPR) in Europe and the California Consumer Privacy Act (CCPA) in the United States. Since we do not collect, transmit, or sell your personal financial data to third parties, we natively respect your rights to data minimization, privacy, and data portability. You can access, edit, export, or delete your data directly inside the app settings at any time.</p>
     </section>
 
@@ -126,7 +145,7 @@
       <p>&copy; 2026 Sajid Khokhar. All rights reserved.</p>
       <nav>
         <a href="terms-and-use.html">Terms of Use</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA (iOS)</a>
         <a href="mailto:support.sajidapps@gmail.com">Contact</a>
       </nav>
     </footer>
